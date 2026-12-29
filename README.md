@@ -1,5 +1,7 @@
 # easyleadcloud-mx-check
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zestifym1771-sketch-easyleadcloud-mx-check-7a661754/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zestifym1771-sketch-easyleadcloud-mx-check-7a661754)
+
 Zero-dependency CLI & MCP server that checks live **DNS MX, SPF, and DMARC** records before you send outbound emails — helping prevent hard bounces and protect domain reputation.
 
 Prefer a browser UI with zero install? Use the free **[EasyLeadCloud MX Email Checker](https://easyleadcloud.com/tools/mx-email-checker)**.
